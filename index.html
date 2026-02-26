@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Kompetensi</title>
+
+<style>
+:root{
+  --primary:#2563eb;
+  --secondary:#0ea5e9;
+  --accent:#16a34a;
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+  --border:#e5e7eb;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+.header{
+  padding:28px 20px 18px;
+  text-align:center;
+  background:linear-gradient(135deg,#2563eb,#0ea5e9);
+  color:#fff;
+}
+
+.header h1{
+  margin:0;
+  font-size:1.8rem;
+  font-weight:800;
+  letter-spacing:.3px;
+}
+
+.header p{
+  margin-top:6px;
+  font-size:13px;
+  opacity:.9;
+}
+
+/* MAIN */
+.main{
+  max-width:680px;
+  margin:auto;
+  padding:18px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn{
+  display:block;
+  width:100%;
+  text-align:center;
+  padding:18px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#22c55e,#16a34a);
+  color:#fff;
+  font-size:17px;
+  font-weight:900;
+  text-decoration:none;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  margin-bottom:20px;
+  transition:.2s ease;
+}
+
+.primary-btn:hover{
+  transform:translateY(-2px);
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  border-radius:20px;
+  padding:16px;
+  box-shadow:0 8px 22px rgba(0,0,0,.08);
+}
+
+/* DETAILS */
+details{
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:12px 14px;
+  margin-bottom:12px;
+  background:#ffffff;
+}
+
+details[open]{
+  background:#f0f9ff;
+  border-color:#bae6fd;
+}
+
+summary{
+  cursor:pointer;
+  font-weight:800;
+  font-size:15px;
+  list-style:none;
+  position:relative;
+  padding-right:20px;
+}
+
+summary::after{
+  content:"+";
+  position:absolute;
+  right:0;
+  top:0;
+  font-size:20px;
+  font-weight:900;
+  color:var(--primary);
+}
+
+details[open] summary::after{
+  content:"–";
+}
+
+.content{
+  margin-top:10px;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.content ul{
+  padding-left:18px;
+  margin:8px 0 0;
+}
+
+.content li{
+  margin-bottom:6px;
+  line-height:1.5;
+}
+
+/* FOOTER NOTE */
+.note{
+  margin-top:16px;
+  text-align:center;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* PRINT */
+@media print{
+  body{background:#fff}
+  .header{color:#000;background:#fff}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Uji Kompetensi</h1>
+  <p>Layanan Digital Kepegawaian</p>
+</div>
+
+<div class="main">
+
+  <!-- TOMBOL UTAMA -->
+  <a class="primary-btn" target="_blank"
+     href="https://script.google.com/macros/s/AKfycbxb6L04oUcKcm01Kf7smPcVVAf-1ZTBGN23Br7vaCIpcrOcu-L60oJCJoNwft7nJgR7Fw/exec">
+    📝 Pendaftaran
+  </a>
+
+  <!-- INFORMASI / PERSYARATAN -->
+  <div class="card">
+
+    <details open>
+      <summary>Kenaikan Jenjang Jabatan  
+        <br><small style="font-weight:500;color:#64748b">
+        Contoh: Perawat Terampil → Perawat Mahir
+        </small>
+      </summary>
+      <div class="content">
+        <ul>
+          <li>Ijazah relevan</li>
+          <li>Transkrip Nilai</li>
+          <li>PAK Konvensional, Integrasi, atau Konversi SKP</li>
+          <li>SKP minimal bernilai Baik (2 tahun terakhir)</li>
+          <li>SK Jabatan terakhir</li>
+          <li>SK Pangkat terakhir</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>Perpindahan Antar Jabatan</summary>
+      <div class="content">
+        <ul>
+          <li>Ijazah relevan</li>
+          <li>Transkrip Nilai</li>
+          <li>Surat Melaksanakan Tugas</li>
+          <li>SKP 2 tahun terakhir bernilai Baik</li>
+          <li>SK Jabatan terakhir</li>
+          <li>SK Pangkat terakhir</li>
+          <li>STR</li>
+          <li>PAK Pengangkatan</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>Jabatan Lebih Tinggi</summary>
+      <div class="content">
+        <ul>
+          <li>SKP bernilai Sangat Baik</li>
+          <li>Rekam jejak tanpa pelanggaran disiplin</li>
+        </ul>
+      </div>
+    </details>
+
+  </div>
+
+  <div class="note">
+    Pastikan seluruh persyaratan telah disiapkan sebelum melakukan pendaftaran.
+  </div>
+
+</div>
+
+</body>
+</html>
